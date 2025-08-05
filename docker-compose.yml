@@ -1,0 +1,9 @@
+services:
+  janus:
+    image: canyan/janus-gateway:latest
+    ports:
+      - "8088:8088"       # HTTP API
+      - "8004:8004/udp"   # RTP input from GStreamer
+    volumes:
+      - ./janus-config:/usr/local/etc/janus
+      - ./recordings:/opt/janus/recordings

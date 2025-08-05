@@ -1,0 +1,4 @@
+Cannot generate into C:\Users\magun\Videos\project\CRTCRecorder\cmake-build-debug
+It was created with incompatible generator 'MinGW Makefiles'
+
+Please either delete it manually or select another generation directory

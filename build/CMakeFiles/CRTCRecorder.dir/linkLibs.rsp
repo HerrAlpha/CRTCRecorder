@@ -1,0 +1,1 @@
+  -LC:/gstreamer/1.0/mingw_x86_64/lib  -lgstvideo-1.0 -lgstbase-1.0 -lgstreamer-1.0 -lgobject-2.0 -lglib-2.0 -lintl -lws2_32 -lwinmm -lole32 -loleaut32 -luuid -lstrmiids -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

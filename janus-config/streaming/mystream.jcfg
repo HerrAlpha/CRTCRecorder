@@ -1,0 +1,10 @@
+{
+  "type": "rtp",
+  "id": 1234,
+  "description": "GStreamer Livestream",
+  "audio": false,
+  "video": true,
+  "videoport": 8004,
+  "videopt": 96,
+  "videortpmap": "H264/90000"
+}

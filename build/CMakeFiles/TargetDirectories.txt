@@ -1,0 +1,3 @@
+C:/Users/magun/Videos/project/CRTCRecorder/build/CMakeFiles/CRTCRecorder.dir
+C:/Users/magun/Videos/project/CRTCRecorder/build/CMakeFiles/edit_cache.dir
+C:/Users/magun/Videos/project/CRTCRecorder/build/CMakeFiles/rebuild_cache.dir
